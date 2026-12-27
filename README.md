@@ -201,32 +201,6 @@ Full-stack user management application with authentication and user administrati
 
 ---
 
-## 📅 AppointFlow
-
-Full-stack appointment management platform designed around users, authentication and scheduling.
-
-**Stack**
-
-`React` `Node.js` `Express.js` `MongoDB` `JWT`
-
-**Concept**
-
-```text
-User
- ↓
-Authentication
- ↓
-Available Services
- ↓
-Available Slots
- ↓
-Appointment
- ↓
-Management Dashboard
-```
-
----
-
 # 📊 GitHub Analytics
 
 <p align="center">
